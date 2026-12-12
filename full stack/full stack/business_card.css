@@ -1,0 +1,30 @@
+body{
+    margin: 20px;
+
+}
+
+.photo{
+    width: 200px;
+    border-radius: 100px;
+    margin-right: 10px;
+    
+
+}
+
+.card{
+    width: 500px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    border-bottom: 10px solid #713b4b;
+    background-color: #0B132B;
+    text-align: center;
+    color: #f2a900;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin: 0px auto;
+    
+    
+}
+
+
+
